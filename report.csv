@@ -1,0 +1,9 @@
+report_type,name,error_count,warning_count,total_cost,total_budget,over_budget
+service,db,2,3,,,
+service,web,2,5,,,
+service,payments,1,1,,,
+service,auth,1,2,,,
+team,platform,,,1646.15,2050.0,No
+team,data,,,1700.8,1500.0,Yes
+team,analytics,,,665.1,1000.0,No
+team,payments,,,1961.05,1950.0,Yes
